@@ -1,0 +1,3 @@
+com\healthcare\service\AppointmentServiceTest.class
+com\healthcare\service\MedicalRecordServiceTest.class
+com\healthcare\service\AuthServiceTest.class
