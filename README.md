@@ -133,3 +133,4 @@ Healthcare-Appointment-Workflow-System-SpringBoot/
 ├── docker-compose.yml
 └── README.md
 ```
+![Image](https://github.com/user-attachments/assets/e71fec2d-10d6-4ad5-a39c-4fd7f3bfb1eb)
