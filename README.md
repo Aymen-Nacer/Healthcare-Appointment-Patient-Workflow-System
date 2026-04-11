@@ -1,4 +1,4 @@
-# Healthcare Appointment System — Spring Boot Edition
+# Healthcare Appointment System — Spring Boot
 
 A full-stack healthcare workflow system demonstrating the complete appointment lifecycle:
 
